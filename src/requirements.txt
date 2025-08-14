@@ -1,0 +1,8 @@
+numpy
+opencv-python
+ultralytics
+deepface
+fastapi
+uvicorn
+pydantic
+streamlit
